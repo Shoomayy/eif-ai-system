@@ -1,0 +1,28 @@
+{
+  "goals": [
+    "build me a startup plan for AI company"
+  ],
+  "tasks": [
+    {
+      "task": "build me a startup plan for AI company",
+      "best_agent": "analyst"
+    }
+  ],
+  "agents": {
+    "planner": {
+      "agent": "planner",
+      "score": 0.7,
+      "output": "plan structure"
+    },
+    "analyst": {
+      "agent": "analyst",
+      "score": 0.9,
+      "output": "risk analysis"
+    },
+    "builder": {
+      "agent": "builder",
+      "score": 0.8,
+      "output": "execution plan"
+    }
+  }
+}
